@@ -1,0 +1,2 @@
+﻿bill_id,patient_id,treatment_id,bill_date,amount,payment_method,payment_status
+MP40D-B-ERR001,MP40D-P-0001,MP40D-T-0001,2026-13-28,1000.00,UPI,Pending

@@ -1,0 +1,37 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local execution logs and reports
+logs/
+*.log
+
+# Backup and temporary files
+*.bak
+*.bak_*
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Local datasets and generated files
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Power BI temporary files
+*.pbit.lock
+*.pbix.lock

@@ -1,0 +1,2 @@
+﻿appointment_id,patient_id,doctor_id,appointment_date,appointment_time,reason_for_visit,status
+MP40D-A-RB003,MP40D-P-0001,MP40D-D-0001,2026-11-28,11:00:00,Controlled rollback test consultation,Scheduled
