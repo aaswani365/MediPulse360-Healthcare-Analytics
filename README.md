@@ -206,7 +206,7 @@ The Power BI report contains eight analytical pages:
 
 ### Dashboard Preview
 
-![Executive Overview](powerbi/screenshots/01_executive_overview/.jpg)
+![Executive Overview](powerbi/screenshots/01_executive_overview.jpg)
 
 Additional dashboard screenshots are available in `powerbi/screenshots/`.
 
